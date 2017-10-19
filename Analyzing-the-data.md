@@ -1,0 +1,3 @@
+The analyzing part is basically why there is a separate folder for each news site. Since each news site has different page structure, getting the main text is also different, hence the different files.
+
+For each url there will be two different ways to analyze the sentiment. Through textblob or vader sentiment analysis. The two of them mostly give the same result but can sometimes vary. The result will be recorded in xxx_yyy_analyze_zzz.txt file. Where xxx is the news site, yyy is the candidate and zzz is the method we use.
